@@ -12,7 +12,7 @@ pipeline {
         }
         stage ("Git Checkout") {
             steps {
-                git branch: 'main', url: 'https://github.com/uttamkamar/Starbucks-Application.git'
+                git branch: 'main', url: 'https://github.com/uttamkamar/starbucks.git'
             }
         }
         stage("Install NPM Dependencies") {
